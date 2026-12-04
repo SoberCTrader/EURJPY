@@ -829,7 +829,7 @@ def main():
     files = []
     for name in sorted(os.listdir(indir)):
         p = os.path.join(indir, name)
-        if os.path.isfile(p) and name.lower().endswith(".csv") and name.lower() != "anomalies.csv":
+        if os.path.isfile(p) and name.lower().endswith((".csv", ".txt")) and name.lower() != "anomalies.csv":
             files.append(load_file(p))
 
     manifest = []
